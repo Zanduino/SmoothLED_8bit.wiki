@@ -1,4 +1,4 @@
-# LED CIE 1931 ligthness compensation
+# LED CIE 1931 lightness compensation
 
 When fading or brightening a LED using PWM from 0 - 255 the actual PWM value and what our eyes perceive as the brightness do not correspond completely. Particularly in the lower PWM range we can see minute differences in brightness at each step, but after reaching 50% PWM duty cycle and higher we can barely see the difference.
 
